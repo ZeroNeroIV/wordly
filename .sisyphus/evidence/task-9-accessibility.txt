@@ -1,0 +1,28 @@
+# Task 9: Accessibility (ARIA) Improvements
+
+## Added ARIA Attributes:
+
+### 1. GameGrid Component (src/components/GameGrid.tsx)
+- `role="grid"` on container div
+- `aria-label="Wordle game grid"` on container div
+
+### 2. GameRow Component (src/components/GameRow.tsx)
+- `role="row"` on row div
+- `role="gridcell"` on each cell div
+- `aria-label` on each cell: "${letter} ${state}" or "empty"
+
+### 3. Keyboard Component (src/components/Keyboard.tsx)
+- `aria-label={key}` on each button (already existed)
+
+### 4. GameStatus Component (src/components/GameStatus.tsx)
+- `aria-label="Start a new game"` on New Game button
+
+### 5. Main Page (src/app/page.tsx)
+- Wrapped h1 in `<header>` semantic tag
+- Wrapped game content in `<main>` semantic tag
+- `role="status"` on message container
+- `aria-live="polite"` on message container
+- `role="alert"` on error message paragraph
+
+## Verification Status: ✅ PASSED
+All basic ARIA attributes added for screen reader accessibility.
